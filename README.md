@@ -64,7 +64,8 @@
 
 <div align="center">
 
-[![Repository](https://img.shields.io/badge/REPOSITORY-MY_FIRST_PORTFOLIO-122230?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hello-thebhanu/thebhanu-portfolio)
+[![Live](https://img.shields.io/badge/LIVE-MY_FIRST_PORTFOLIO-0E74BA?style=for-the-badge&logo=githubpages&logoColor=white)](https://hello-thebhanu.github.io/thebhanu-portfolio/)
+[![Repository](https://img.shields.io/badge/REPOSITORY-THEBHANU--PORTFOLIO-122230?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hello-thebhanu/thebhanu-portfolio)
 
 </div>
 
