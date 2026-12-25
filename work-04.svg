@@ -53,7 +53,7 @@
 <circle cx="40" cy="380" r="220" fill="#BAE6FD" opacity=".4"/>
 
 <text class="kick fade" x="56" y="64">04 · AI · COMPANION · 2026</text>
-<g class="pulse"><rect x="1008" y="36" width="136" height="48" rx="24" fill="#0E74BA"/><text class="badge" x="1076.0" y="67" text-anchor="middle">IN DEV</text></g>
+<g class="pulse"><rect x="992" y="36" width="136" height="48" rx="24" fill="#0E74BA"/><text class="badge" x="1060.0" y="67" text-anchor="middle">IN DEV</text></g>
 <text class="title rise" style="font-size:66px;animation-delay:0.000s" x="56" y="148">Z</text><text class="title rise" style="font-size:66px;animation-delay:0.055s" x="90" y="148">u</text><text class="title rise" style="font-size:66px;animation-delay:0.110s" x="125" y="148">n</text><text class="title rise" style="font-size:66px;animation-delay:0.165s" x="159" y="148">o</text><rect x="56" y="166" width="137" height="5" rx="2.5" fill="#BAE6FD"/><rect x="56" y="165" width="150" height="7" rx="3.5" fill="#0E74BA"><animate attributeName="x" values="56;43;56" dur="4.2s" repeatCount="indefinite"/></rect>
 <text class="sub fade" style="animation-delay:.5s" x="56" y="208">An AI Companion In Development, Designed</text>
 <text class="sub fade" style="animation-delay:.7s" x="56" y="246">To Feel Alive, Not Robotic.</text>
