@@ -38,6 +38,7 @@
 <div align="center">
 
 [![Live](https://img.shields.io/badge/LIVE-THEBHANU--BRUSHFOLIO.NETLIFY.APP-38A8E8?style=for-the-badge&logo=netlify&logoColor=white)](https://thebhanu-brushfolio.netlify.app)
+[![Repository](https://img.shields.io/badge/REPOSITORY-THEBHANU--BRUSHFOLIO-122230?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hello-thebhanu/thebhanu-brushfolio)
 
 </div>
 
