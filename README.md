@@ -11,11 +11,11 @@
 
 </div>
 
-<img src="./about.gif" alt="About Bhanu" width="100%" />
+<img src="./about.svg" alt="About Bhanu" width="100%" />
 
 ## 02 · Selected Work
 
-<img src="./work-01.gif" alt="thebhanu.in" width="100%" />
+<img src="./work-01.svg" alt="thebhanu.in" width="100%" />
 
 <div align="center">
 
@@ -24,7 +24,7 @@
 
 </div>
 
-<img src="./work-02.gif" alt="thebhanu.dev" width="100%" />
+<img src="./work-02.svg" alt="thebhanu.dev" width="100%" />
 
 <div align="center">
 
@@ -33,7 +33,7 @@
 
 </div>
 
-<img src="./work-03.gif" alt="Brushfolio" width="100%" />
+<img src="./work-03.svg" alt="Brushfolio" width="100%" />
 
 <div align="center">
 
@@ -41,8 +41,8 @@
 
 </div>
 
-<img src="./work-04.gif" alt="Zuno" width="100%" />
-<img src="./work-05.gif" alt="THE BHANU X Portfolio" width="100%" />
+<img src="./work-04.svg" alt="Zuno" width="100%" />
+<img src="./work-05.svg" alt="THE BHANU X Portfolio" width="100%" />
 
 <div align="center">
 
@@ -50,8 +50,8 @@
 
 </div>
 
-<img src="./work-06.gif" alt="Quick Cash" width="100%" />
-<img src="./work-07.gif" alt="THE BHANU Studio" width="100%" />
+<img src="./work-06.svg" alt="Quick Cash" width="100%" />
+<img src="./work-07.svg" alt="THE BHANU Studio" width="100%" />
 
 <div align="center">
 
@@ -59,8 +59,8 @@
 
 </div>
 
-<img src="./work-08.gif" alt="CoffeeCraft" width="100%" />
-<img src="./work-09.gif" alt="My First Portfolio" width="100%" />
+<img src="./work-08.svg" alt="CoffeeCraft" width="100%" />
+<img src="./work-09.svg" alt="My First Portfolio" width="100%" />
 
 <div align="center">
 
@@ -68,7 +68,7 @@
 
 </div>
 
-<img src="./toolkit.gif" alt="Toolkit" width="100%" />
+<img src="./toolkit.svg" alt="Toolkit" width="100%" />
 
 <div align="center">
 
@@ -94,8 +94,8 @@
 
 </div>
 
-<img src="./certifications.gif" alt="Certifications" width="100%" />
-<img src="./connect.gif" alt="Connect" width="100%" />
+<img src="./certifications.svg" alt="Certifications" width="100%" />
+<img src="./connect.svg" alt="Connect" width="100%" />
 
 <div align="center">
 

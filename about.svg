@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img">
+
+<style>
+.kick{font:600 19px ui-monospace,Menlo,monospace;letter-spacing:3px;fill:#0E74BA}
+.title{font:700 64px Georgia,'Times New Roman',serif;fill:#122230}
+.sub{font:400 27px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#547084}
+.tag{font:600 18px ui-monospace,Menlo,monospace;fill:#0E74BA}
+.badge{font:700 20px -apple-system,Segoe UI,sans-serif;fill:#fff;letter-spacing:2px}
+.small{font:600 16px ui-monospace,Menlo,monospace;letter-spacing:2px;fill:#0E74BA}
+.cardv{font:700 30px -apple-system,Segoe UI,sans-serif;fill:#122230}
+.cards{font:400 20px -apple-system,Segoe UI,sans-serif;fill:#547084}
+@keyframes travel{to{stroke-dashoffset:-2400}}
+@keyframes travel2{to{stroke-dashoffset:2400}}
+@keyframes rise{0%{opacity:0;transform:translateY(26px)}55%{opacity:1;transform:translateY(0)}100%{opacity:1;transform:translateY(0)}}
+@keyframes fadein{0%{opacity:0}60%{opacity:1}100%{opacity:1}}
+@keyframes sweep{0%{transform:translateX(-420px)}55%{transform:translateX(1250px)}100%{transform:translateX(1250px)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:1;transform:scale(1.25)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.borderline{fill:none;stroke:url(#linegrad);stroke-width:4;stroke-linecap:round;stroke-dasharray:340 2060;animation:travel 4.5s linear infinite}
+.borderline2{fill:none;stroke:#38A8E8;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:120 2280;opacity:.75;animation:travel2 6s linear infinite}
+.faint{fill:none;stroke:#BFE3F7;stroke-width:2}
+.rise{animation:rise 3.6s ease infinite}
+.fade{animation:fadein 3.6s ease infinite}
+.bob{animation:bob 2.6s ease-in-out infinite}
+.pulse{animation:pulse 1.8s ease-in-out infinite}
+.tw{transform-origin:center;transform-box:fill-box;animation:twinkle 2.2s ease-in-out infinite}
+</style>
+
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#FFF8EB"/><stop offset=".55" stop-color="#F2FAFF"/><stop offset="1" stop-color="#DFF3FE"/>
+</linearGradient>
+<linearGradient id="linegrad" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#7DD3FC"/><stop offset=".5" stop-color="#0E74BA"/><stop offset="1" stop-color="#38A8E8"/>
+</linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse">
+<path d="M54 0H0V54" fill="none" stroke="#38A8E8" stroke-opacity=".13"/>
+</pattern>
+<clipPath id="clip"><rect x="8" y="8" width="1184" height="524" rx="30"/></clipPath>
+</defs>
+
+<rect x="8" y="8" width="1184" height="524" rx="30" fill="url(#bg)"/>
+<g clip-path="url(#clip)">
+<rect x="8" y="8" width="1184" height="524" fill="url(#grid)"/>
+<circle cx="1050" cy="-40" r="260" fill="#7DD3FC" opacity=".28"/>
+<circle cx="40" cy="540" r="220" fill="#BAE6FD" opacity=".4"/>
+
+<text class="kick fade" x="56" y="60">01 · ABOUT</text>
+<text class="title rise" style="font-size:60px;animation-delay:0.000s" x="56" y="132">H</text><text class="title rise" style="font-size:60px;animation-delay:0.055s" x="87" y="132">e</text><text class="title rise" style="font-size:60px;animation-delay:0.110s" x="118" y="132">l</text><text class="title rise" style="font-size:60px;animation-delay:0.165s" x="134" y="132">l</text><text class="title rise" style="font-size:60px;animation-delay:0.220s" x="150" y="132">o</text><text class="title rise" style="font-size:60px;animation-delay:0.275s" x="181" y="132">,</text><text class="title rise" style="font-size:60px;animation-delay:0.330s" x="212" y="132"> </text><text class="title rise" style="font-size:60px;animation-delay:0.385s" x="232" y="132">I</text><text class="title rise" style="font-size:60px;animation-delay:0.440s" x="264" y="132">&</text><text class="title rise" style="font-size:60px;animation-delay:0.495s" x="295" y="132">#</text><text class="title rise" style="font-size:60px;animation-delay:0.550s" x="326" y="132">x</text><text class="title rise" style="font-size:60px;animation-delay:0.605s" x="357" y="132">2</text><text class="title rise" style="font-size:60px;animation-delay:0.660s" x="388" y="132">7</text><text class="title rise" style="font-size:60px;animation-delay:0.715s" x="420" y="132">;</text><text class="title rise" style="font-size:60px;animation-delay:0.770s" x="451" y="132">m</text><text class="title rise" style="font-size:60px;animation-delay:0.825s" x="498" y="132"> </text><text class="title rise" style="font-size:60px;animation-delay:0.880s" x="518" y="132">B</text><text class="title rise" style="font-size:60px;animation-delay:0.935s" x="549" y="132">h</text><text class="title rise" style="font-size:60px;animation-delay:0.990s" x="580" y="132">a</text><text class="title rise" style="font-size:60px;animation-delay:1.045s" x="612" y="132">n</text><text class="title rise" style="font-size:60px;animation-delay:1.100s" x="643" y="132">u</text><text class="title rise" style="font-size:60px;animation-delay:1.155s" x="674" y="132">.</text><rect x="56" y="150" width="634" height="5" rx="2.5" fill="#BAE6FD"/><rect x="56" y="149" width="150" height="7" rx="3.5" fill="#0E74BA"><animate attributeName="x" values="56;540;56" dur="4.2s" repeatCount="indefinite"/></rect>
+<rect x="56" y="176" width="700" height="330" rx="22" fill="#102A40"/>
+<circle cx="88" cy="206" r="9" fill="#F0406A"/><circle cx="118" cy="206" r="9" fill="#FFB454"/><circle cx="148" cy="206" r="9" fill="#34D399"/>
+<text style="font:400 19px ui-monospace,monospace;fill:#BAE6FD" x="180" y="213">bhanu@thebhanu.dev: ~</text>
+<text class="fade" style="font:400 21px ui-monospace,Menlo,monospace;fill:#7DD3FC;animation-delay:0.00s" x="84" y="252">$ whoami</text><text class="fade" style="font:400 21px ui-monospace,Menlo,monospace;fill:#FFF8EB;animation-delay:0.28s" x="84" y="282">  Bhanu Prakash · Frontend · UI/UX</text><text class="fade" style="font:400 21px ui-monospace,Menlo,monospace;fill:#7DD3FC;animation-delay:0.56s" x="84" y="312">$ cat education.txt</text><text class="fade" style="font:400 21px ui-monospace,Menlo,monospace;fill:#FFF8EB;animation-delay:0.84s" x="84" y="342">  B.Tech ECE · SVCN Nellore · 2027</text><text class="fade" style="font:400 21px ui-monospace,Menlo,monospace;fill:#7DD3FC;animation-delay:1.12s" x="84" y="372">$ ls ./shipped</text><text class="fade" style="font:400 21px ui-monospace,Menlo,monospace;fill:#FFF8EB;animation-delay:1.40s" x="84" y="402">  thebhanu.in  dev  brushfolio  zuno</text><text class="fade" style="font:400 21px ui-monospace,Menlo,monospace;fill:#7DD3FC;animation-delay:1.68s" x="84" y="432">$ cat principle.txt</text><text class="fade" style="font:400 21px ui-monospace,Menlo,monospace;fill:#FFD6A5;animation-delay:1.96s" x="84" y="462">  Motion Is The Product.</text>
+<rect x="84" y="478" width="12" height="22" fill="#7DD3FC" style="animation:blink 1s steps(1) infinite"/>
+<g class="bob" style="animation-delay:0.00s"><rect x="790" y="196" width="354" height="88" rx="18" fill="#ffffff" fill-opacity=".85" stroke="#38A8E8" stroke-width="2"/><text class="small" x="818" y="228">PRIMARY CRAFT</text><text class="cardv" x="818" y="264">Frontend</text></g><g class="bob" style="animation-delay:0.40s"><rect x="790" y="300" width="354" height="88" rx="18" fill="#ffffff" fill-opacity=".85" stroke="#38A8E8" stroke-width="2"/><text class="small" x="818" y="332">DESIGN EYE</text><text class="cardv" x="818" y="368">UI / UX</text></g><g class="bob" style="animation-delay:0.80s"><rect x="790" y="404" width="354" height="88" rx="18" fill="#ffffff" fill-opacity=".85" stroke="#38A8E8" stroke-width="2"/><text class="small" x="818" y="436">DRAWN TO</text><text class="cardv" x="818" y="472">Creative Dev</text></g>
+<rect x="-160" y="0" width="220" height="540" fill="url(#shine)" style="animation:sweep 4.8s ease-in-out infinite"/>
+<path class="tw" style="animation-delay:0.00s" d="M90 49 L93 57 L101 60 L93 63 L90 71 L87 63 L79 60 L87 57 Z" fill="#0E74BA"/><path class="tw" style="animation-delay:0.31s" d="M1080 59 L1083 67 L1091 70 L1083 73 L1080 81 L1077 73 L1069 70 L1077 67 Z" fill="#0E74BA"/><path class="tw" style="animation-delay:0.62s" d="M980 309 L983 317 L991 320 L983 323 L980 331 L977 323 L969 320 L977 317 Z" fill="#0E74BA"/><path class="tw" style="animation-delay:0.93s" d="M160 319 L163 327 L171 330 L163 333 L160 341 L157 333 L149 330 L157 327 Z" fill="#0E74BA"/><path class="tw" style="animation-delay:1.24s" d="M640 33 L643 41 L651 44 L643 47 L640 55 L637 47 L629 44 L637 41 Z" fill="#0E74BA"/><path class="tw" style="animation-delay:1.55s" d="M760 329 L763 337 L771 340 L763 343 L760 351 L757 343 L749 340 L757 337 Z" fill="#0E74BA"/><path class="tw" style="animation-delay:1.86s" d="M420 319 L423 327 L431 330 L423 333 L420 341 L417 333 L409 330 L417 327 Z" fill="#0E74BA"/>
+</g>
+<rect class="faint" x="8" y="8" width="1184" height="524" rx="30"/>
+<rect class="borderline" x="8" y="8" width="1184" height="524" rx="30"/>
+<rect class="borderline2" x="16" y="16" width="1168" height="508" rx="24"/>
+</svg>
