@@ -61,6 +61,15 @@
 </div>
 
 <img src="./work-08.svg" alt="CoffeeCraft" width="100%" />
+<img src="./work-10.svg" alt="Video Portfolio" width="100%" />
+
+<div align="center">
+
+[![Live](https://img.shields.io/badge/LIVE-THEBHANU--VIDEOPORTFOLIO.NETLIFY.APP-38A8E8?style=for-the-badge&logo=netlify&logoColor=white)](https://thebhanu-videoportfolio.netlify.app)
+[![Repository](https://img.shields.io/badge/REPOSITORY-THEBHANU--VIDEOPORTFOLIO-122230?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hello-thebhanu/thebhanu-videoportfolio)
+
+</div>
+
 <img src="./work-09.svg" alt="My First Portfolio" width="100%" />
 
 <div align="center">
