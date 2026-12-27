@@ -70,6 +70,11 @@
 
 </div>
 
+[![THEBHANUWorld](./world-card.svg)](https://thebhanu-world.netlify.app)
+
+[![Live](https://img.shields.io/badge/LIVE-6FB7C9?style=for-the-badge)](https://thebhanu-world.netlify.app)
+[![Repository](https://img.shields.io/badge/REPOSITORY-122230?style=for-the-badge)](https://github.com/hello-thebhanu/thebhanu-world)
+
 <img src="./work-09.svg" alt="My First Portfolio" width="100%" />
 
 <div align="center">
